@@ -22,7 +22,7 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="min-h-screen bg-light-bg text-light-text transition-colors duration-500 dark:bg-dark-bg dark:text-dark-text">
+      <div className="min-h-screen overflow-x-clip bg-light-bg text-light-text transition-colors duration-500 dark:bg-dark-bg dark:text-dark-text">
         {/* Elemen global: Preloader, Scroll Progress Bar, dan Custom Cursor */}
         <Preloader />
         <ScrollProgress />

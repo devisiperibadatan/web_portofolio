@@ -149,7 +149,7 @@ export default function Hero() {
 
           <motion.h1
             variants={itemVariants}
-            className="mt-1 text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-5xl lg:text-6xl"
+            className="mt-1 break-words text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-5xl lg:text-6xl"
           >
             {profileData.name}
           </motion.h1>
@@ -260,7 +260,7 @@ export default function Hero() {
             <motion.div
               animate={shouldReduceMotion ? undefined : { y: [4, -4, 4] }}
               transition={{ duration: 3.5, repeat: Infinity, ease: 'easeInOut' }}
-              className="glass-card absolute -bottom-4 -left-4 rounded-2xl px-4 py-2.5 text-xs font-bold text-slate-800 dark:text-white"
+              className="glass-card absolute -bottom-4 left-2 rounded-2xl px-4 py-2.5 text-xs font-bold text-slate-800 dark:text-white sm:-left-4"
             >
               ⚡ Full-Stack & ERM Developer
             </motion.div>

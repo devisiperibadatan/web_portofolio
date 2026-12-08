@@ -70,12 +70,12 @@ function ProjectTiltCard({ project, onSelect }) {
             {project.category}
           </span>
 
-          {/* Tombol cepat buka modal detail */}
+          {/* Tombol cepat buka modal detail (selalu terlihat di mobile, muncul saat hover di desktop) */}
           <button
             type="button"
             onClick={() => onSelect(project)}
             aria-label={`Lihat detail ${project.title}`}
-            className="absolute right-3.5 bottom-3.5 flex items-center gap-1.5 rounded-xl bg-white/90 px-3 py-1.5 text-xs font-semibold text-slate-900 opacity-0 shadow-md backdrop-blur-md transition-all duration-300 group-hover:opacity-100 hover:bg-indigo-600 hover:text-white dark:bg-slate-900/90 dark:text-white"
+            className="absolute right-3.5 bottom-3.5 flex items-center gap-1.5 rounded-xl bg-white/90 px-3 py-1.5 text-xs font-semibold text-slate-900 opacity-100 shadow-md backdrop-blur-md transition-all duration-300 sm:opacity-0 sm:group-hover:opacity-100 hover:bg-indigo-600 hover:text-white dark:bg-slate-900/90 dark:text-white"
           >
             <FiEye className="h-3.5 w-3.5" />
             Detail

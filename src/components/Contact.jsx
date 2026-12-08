@@ -109,7 +109,7 @@ export default function Contact() {
                   <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-accent-gradient text-white shadow-md">
                     <Icon className="h-5 w-5" />
                   </div>
-                  <div>
+                  <div className="min-w-0">
                     <p className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
                       {item.label}
                     </p>
@@ -118,12 +118,12 @@ export default function Contact() {
                         href={item.href}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="mt-0.5 block text-sm font-bold text-slate-900 hover:text-indigo-600 dark:text-white dark:hover:text-cyan-400 sm:text-base"
+                        className="mt-0.5 block break-words text-sm font-bold text-slate-900 hover:text-indigo-600 dark:text-white dark:hover:text-cyan-400 sm:text-base"
                       >
                         {item.value}
                       </a>
                     ) : (
-                      <p className="mt-0.5 text-sm font-bold text-slate-900 dark:text-white sm:text-base">
+                      <p className="mt-0.5 break-words text-sm font-bold text-slate-900 dark:text-white sm:text-base">
                         {item.value}
                       </p>
                     )}
