@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Pengaturan dasar halaman & scroll halus */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  /* Sembunyikan kursor bawaan hanya di perangkat desktop yang mendukung hover/pointer presisi */
+  @media (pointer: fine) and (min-width: 768px) {
+    body.custom-cursor-active,
+    body.custom-cursor-active a,
+    body.custom-cursor-active button {
+      cursor: none !important;
+    }
+  }
+}
+
+/* Utilitas komponen reusable (glassmorphism, teks gradient, efek 3D) */
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-indigo-500 via-violet-500 to-cyan-500 bg-clip-text text-transparent;
+  }
+
+  .bg-accent-gradient {
+    @apply bg-gradient-to-r from-indigo-600 via-violet-600 to-cyan-500;
+  }
+
+  .glass-card {
+    @apply bg-white/75 dark:bg-slate-900/70 backdrop-blur-xl border border-slate-200/80 dark:border-slate-800/80 shadow-lg shadow-slate-200/40 dark:shadow-black/30;
+  }
+}
+
+/* Custom scrollbar agar selaras dengan tema */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(99, 102, 241, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(99, 102, 241, 0.65);
+}
+
+/* Hormati preferensi pengguna yang menonaktifkan animasi (prefers-reduced-motion) */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-marquee,
+  .animate-marquee-reverse,
+  .animate-pulse-slow {
+    animation: none !important;
+  }
+}
